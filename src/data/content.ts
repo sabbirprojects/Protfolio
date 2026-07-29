@@ -124,7 +124,7 @@ export const PROJECTS: Project[] = [
 
 export const SOCIALS = {
   github: "https://github.com/sabbirprojects",
-  linkedin: "https://www.linkedin.com/in/md-sabbir-ahmmed-054631406/",
+  linkedin: "https://www.linkedin.com/in/sabbir-programmar/",
   upwork: "https://www.upwork.com/freelancers/~0149077c60076a9a91?mp_source=share",
   fiverr: "https://www.fiverr.com/sabbir_projects/",
 };
